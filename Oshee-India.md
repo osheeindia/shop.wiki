@@ -1,0 +1,1 @@
+OSHEE is a brand for active people. Among them are people who go in for various sports, either as a hobby or professionally, as well as all those who follow current trends in life.OSHEE is a brand for active people. 
